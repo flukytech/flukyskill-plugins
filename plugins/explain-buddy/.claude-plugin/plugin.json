@@ -1,7 +1,7 @@
 {
   "name": "explain-buddy",
   "description": "Explains any project in plain words, file by file",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "FlukySkill"
   }
