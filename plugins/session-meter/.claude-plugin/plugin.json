@@ -1,0 +1,7 @@
+{
+  "name": "session-meter",
+  "version": "0.1.0",
+  "description": "One line above the prompt: minutes this session has run, prompts sent, and a chai break reminder every 25 minutes.",
+  "author": { "name": "FlukySkill" },
+  "types": "./types/index.d.ts"
+}

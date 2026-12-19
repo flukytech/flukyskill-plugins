@@ -10,6 +10,16 @@
       "name": "explain-buddy",
       "source": "./plugins/explain-buddy",
       "description": "Explains any project in plain words, and checks if your work is ready to share"
+    },
+    {
+      "name": "tool-tally",
+      "source": "./plugins/tool-tally",
+      "description": "Counts Claude's tool calls, shows the count beside the spinner, and adds a /tally command"
+    },
+    {
+      "name": "session-meter",
+      "source": "./plugins/session-meter",
+      "description": "Shows session minutes and prompts sent above the prompt, with a chai break reminder every 25 minutes"
     }
   ]
 }

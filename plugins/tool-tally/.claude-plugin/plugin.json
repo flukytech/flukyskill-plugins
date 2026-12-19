@@ -1,0 +1,6 @@
+{
+  "name": "tool-tally",
+  "version": "0.1.0",
+  "description": "Counts Claude's tool calls, shows the count beside the spinner, and adds a /tally command",
+  "author": { "name": "FlukySkill" }
+}
