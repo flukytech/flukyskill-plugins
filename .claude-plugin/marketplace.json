@@ -1,0 +1,15 @@
+{
+  "name": "flukyskill",
+  "description": "Step-by-step Claude Code plugins from the Mr.FlukySkill channel",
+  "owner": {
+    "name": "FlukySkill",
+    "url": "https://learn.flukytech.com"
+  },
+  "plugins": [
+    {
+      "name": "explain-buddy",
+      "source": "./plugins/explain-buddy",
+      "description": "Explains any project in plain words, and checks if your work is ready to share"
+    }
+  ]
+}
